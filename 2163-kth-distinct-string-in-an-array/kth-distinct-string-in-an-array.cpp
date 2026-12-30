@@ -8,9 +8,9 @@ public:
         for(auto i:arr){
             if(mp[i]==1){
                 k--;
-            }
-            if(k==0){
-                return i;
+                if(k==0){
+                    return i;
+                }
             }
         }
         return "";
